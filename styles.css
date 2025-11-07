@@ -1,0 +1,12 @@
+:root{ --bg:#fff; --fg:#111 }
+.app-root.light{ --bg:#fff; --fg:#111 }
+.app-root.dark{ --bg:#0b0f14; --fg:#e6eef6 }
+.app-root.sepia{ --bg:#f4ecd8; --fg:#2b2b1f }
+.app-root{ background:var(--bg); color:var(--fg); min-height:100vh; font-family: system-ui; }
+.app-header{ display:flex; justify-content:space-between; padding:12px 20px }
+.app-main{ display:flex; gap:12px; padding:12px }
+.left-pane{ width:360px }
+.map-pane{ flex:1 }
+.upload-form input, .upload-form textarea, .upload-form select{ width:100%; margin-bottom:8px; padding:6px }
+.incident-card{ border:1px solid rgba(0,0,0,0.06); padding:8px; margin-bottom:8px }
+.app-root.vertical{ writing-mode: vertical-rl }
